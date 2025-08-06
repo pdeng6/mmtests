@@ -22,7 +22,8 @@ sub initialise() {
 		$fieldLength = $self->{_FieldLength};
 	}
 
-	$self->{_SummaryStats} = [ "_value" ];
+	# Hack for schbench
+	$self->{_SummaryStats} = [ "_mean" ];
 	$self->{_RatioSummaryStat} = [ "_value" ];
 
 	$self->SUPER::initialise($subHeading);
